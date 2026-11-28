@@ -1,0 +1,92 @@
+.nav-item, a.btn {
+  text-decoration: none;
+}
+
+a.nav-item:hover {
+  background-color: var(--lavender);
+  color: var(--primary);
+}
+
+.nav-item[aria-current="page"]:hover {
+  background-color: var(--action);
+  color: white;
+}
+
+.nav-item svg {
+  pointer-events: none;
+}
+
+.table-wrap:focus-visible, .calendar-scroll:focus-visible {
+  outline: 2px solid var(--action);
+  outline-offset: -3px;
+}
+
+.table-wrap th {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+}
+
+.sidebar {
+  overflow-y: auto;
+}
+
+.sidebar nav, .sidebar-footer {
+  flex-shrink: 0;
+}
+
+.access-screen, .shell {
+  min-block-size: 100svh;
+}
+
+:where(input, select, textarea, button, a.btn) {
+  min-block-size: 24px;
+}
+
+@media (pointer: coarse) {
+  .btn, .nav-item, .icon-button, .text-btn,
+  .calendar-controls input, .compact-field select {
+    min-block-size: 44px;
+  }
+}
+
+@media (max-width: 720px) {
+  .sidebar nav {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 145px), 1fr));
+    gap: 6px;
+    padding-block-end: 12px;
+  }
+
+  .sidebar nav .nav-item {
+    padding: 8px 10px;
+  }
+
+  .topbar {
+    flex-wrap: wrap;
+    gap: 4px 10px;
+    height: auto;
+    min-height: 50px;
+    padding-block: 8px;
+  }
+
+  .topbar-actions, .calendar-controls .flex, .date-controls, #ticket-search {
+    flex-wrap: wrap;
+  }
+
+  .topbar-actions {
+    flex-shrink: 1;
+  }
+
+  .section-head, .modal-footer {
+    flex-wrap: wrap;
+  }
+
+  .page-title .btn {
+    white-space: normal;
+  }
+
+  .access-card {
+    padding: 24px;
+  }
+}

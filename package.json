@@ -1,0 +1,22 @@
+{
+  "name": "indigo-barber-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1",
+    "build": "astro build",
+    "start": "node dist/server/entry.mjs"
+  },
+  "trustedDependencies": ["sqlite3"],
+  "dependencies": {
+    "@astrojs/node": "^11.1.0",
+    "astro": "^7.0.0",
+    "knex": "3.3.0",
+    "pdfkit": "^0.21.0",
+    "sqlite3": "6.0.1"
+  }
+}

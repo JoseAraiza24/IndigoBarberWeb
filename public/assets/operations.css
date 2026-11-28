@@ -1,0 +1,42 @@
+[hidden]{display:none!important}
+.access-screen{min-height:100vh;display:grid;grid-template-columns:minmax(260px,1fr) minmax(320px,430px);align-items:center;gap:clamp(30px,8vw,120px);padding:48px max(5vw,30px);max-width:1150px;margin:auto}
+.access-brand h1{font-size:clamp(45px,7vw,96px);line-height:1.03;margin:28px 0 15px;color:var(--primary)}
+.access-brand p,.access-card>p{color:var(--muted)}
+.access-card{padding:32px;box-shadow:0 16px 44px #16142410}
+.access-card h2{font:32px var(--serif);margin:10px 0}
+#access-form{display:grid;gap:16px;margin-top:22px}
+#access-form .field label{font-size:12px}
+#access-form .field input{font-size:14px}
+#logout{padding:6px 9px}
+.topbar-actions{flex-shrink:0}.topbar .avatar{display:none}
+#active-role{max-width:160px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.calendar-controls{flex-wrap:wrap;margin-bottom:10px}
+.compact-field{display:inline-flex;align-items:center;gap:7px;color:var(--muted);font-size:12px}
+.compact-field input,.compact-field select,.calendar-controls input[type=date]{color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:7px;padding:7px;font-size:12px}
+.calendar-range{margin-bottom:12px}
+.calendar-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface);min-width:0}
+.calendar-board{display:grid;grid-template-columns:repeat(var(--columns,1),minmax(140px,1fr));min-height:280px}
+.calendar-board.week{grid-template-columns:repeat(7,minmax(118px,1fr))}
+.calendar-column{display:flex;flex-direction:column;min-width:0;padding:12px;border-inline-end:1px solid var(--line);gap:8px}
+.calendar-column:last-child{border-inline-end:0}
+.calendar-column>header{padding-bottom:8px;border-bottom:1px solid var(--line);display:grid;gap:4px;min-height:55px}
+.calendar-column h3::first-letter{text-transform:uppercase}
+.calendar-item{display:grid;gap:3px;padding:9px;width:100%;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:7px;text-align:left;overflow-wrap:anywhere;font-size:11px}
+.calendar-item[aria-pressed=true]{border-color:var(--primary);box-shadow:0 0 0 1px var(--primary)}
+.calendar-item .pill{justify-self:start}.calendar-slot{align-self:stretch;padding:6px 8px}.calendar-events{display:grid;gap:8px;align-content:start;max-height:415px;overflow-y:auto;padding:2px}.calendar-block{color:var(--muted);font-size:11px;padding:6px;border:1px dashed var(--line);border-radius:6px;overflow-wrap:anywhere}
+.appointment-tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.appointment-tools .btn{font-size:11px;padding:7px}
+#selected-notes{margin-top:6px;overflow-wrap:anywhere}
+.manage-tabs{margin-bottom:18px}.settings-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;align-items:start}
+.settings-body{display:grid;gap:13px;padding:16px 20px}
+.hours-row{display:grid;grid-template-columns:minmax(80px,1fr) 82px 82px;align-items:center;gap:8px;border-bottom:1px solid var(--line);padding:8px 0}
+.hours-row:last-child{margin-bottom:3px}.hours-row input[type=time]{width:100%;min-width:0;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:5px;font-size:11px;padding:4px}
+.check-field{display:flex;gap:5px;align-items:center;font-size:12px}.check-field input{accent-color:var(--action)}
+.block-list{border-top:1px solid var(--line)}.block-row{display:flex;align-items:center;justify-content:space-between;gap:8px}.block-row p{overflow-wrap:anywhere}
+.wide-dialog{width:min(740px,calc(100% - 32px))}.wide-dialog .table-wrap{max-height:48vh}
+#ticket-search{flex-wrap:wrap}.receipt-line,.cash-pair{display:flex;justify-content:space-between;gap:12px}.receipt-line span{overflow-wrap:anywhere}.receipt-line{padding:5px 0;border-bottom:1px solid var(--line)}
+.receipt-total{font-size:20px;border-top:1px solid var(--line);padding-top:8px}
+.cash-preview,.cash-turn{display:grid;gap:7px;border:1px solid var(--line);background:var(--bg);border-radius:9px;padding:12px}.cash-pair{font-size:12px}
+#pos .page-title>.flex{flex-wrap:wrap;justify-content:flex-end}
+.qty-controls{display:flex;align-items:center;gap:5px}.qty-controls button{padding:2px 7px;min-width:27px}
+@media(max-width:1050px){.settings-grid{grid-template-columns:1fr}#active-role{display:none}}
+@media(max-width:720px){.access-screen{grid-template-columns:1fr;gap:18px}.access-brand h1{display:none}.access-brand p{display:none}}

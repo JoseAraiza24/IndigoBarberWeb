@@ -1,0 +1,2669 @@
+{
+  "id": "63c92a1c-cdc4-4b6c-8522-cc8f8bc85211",
+  "version": "2.0",
+  "name": "Indigo Barber Web",
+  "url": "http://127.0.0.1:4323",
+  "tests": [{
+    "id": "67093465-099b-5dd1-8428-a19ce1d69569",
+    "name": "P01 Acceso válido",
+    "commands": [{
+      "id": "249c67c5-7f94-55ab-8c79-eeb91cce7113",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "8c19608a-a7ed-54c4-b68b-f45e34123e38",
+      "comment": "",
+      "command": "waitForElementNotPresent",
+      "target": "css=#boot-screen",
+      "targets": [
+        ["css=#boot-screen", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "30442f05-be84-52f1-8b53-1884e03cf576",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return !document.querySelector('#workspace-shell').hidden;",
+      "targets": [],
+      "value": "sesionActiva"
+    }, {
+      "id": "712d12ec-bf00-5e31-afc8-7913d83f23d4",
+      "comment": "",
+      "command": "if",
+      "target": "${sesionActiva}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d84bb19c-7351-56aa-ab46-aa7bca912cea",
+      "comment": "",
+      "command": "click",
+      "target": "css=#logout",
+      "targets": [
+        ["css=#logout", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "7ec779a5-0ddd-5912-b79f-6a4757c6729a",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#access-user",
+      "targets": [
+        ["css=#access-user", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "fdd3c1c1-6919-51b1-a0ec-f6d9d02258b7",
+      "comment": "",
+      "command": "end",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c2d7a879-2c23-5118-8fa6-9674e8e46a22",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#access-user",
+      "targets": [
+        ["css=#access-user", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "4ee4dc5b-4208-5f8a-b2f8-177b66b84127",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-user\"); field.focus(); field.value = \"selenium.qa\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "141a62d9-3e99-5460-8b97-8638787d338f",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-password\"); field.focus(); field.value = \"Indigo-Selenium-2026\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c6dee193-2a0e-56d5-b40f-de2868cf1869",
+      "comment": "",
+      "command": "click",
+      "target": "css=#access-submit",
+      "targets": [
+        ["css=#access-submit", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "5383f90a-03b6-573e-aa83-95a9fb4089df",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#title-agenda",
+      "targets": [
+        ["css=#title-agenda", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "7f93d70e-9e61-5210-bf71-ef359fcd2f2a",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=#title-agenda",
+      "targets": [
+        ["css=#title-agenda", "css:finder"]
+      ],
+      "value": "Agenda del día"
+    }]
+  }, {
+    "id": "1bd4bf0d-0de5-5da7-95da-6cddbc361ef1",
+    "name": "P02 Citas de una fecha",
+    "commands": [{
+      "id": "396f4394-f31a-552e-ada6-e419962ffdf4",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "714e68b3-abe5-5777-bede-be725448132e",
+      "comment": "",
+      "command": "waitForElementNotPresent",
+      "target": "css=#boot-screen",
+      "targets": [
+        ["css=#boot-screen", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "10da71fd-fbac-55f6-a28c-d20ef2d5aeee",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return !document.querySelector('#access-screen').hidden;",
+      "targets": [],
+      "value": "requiereAcceso"
+    }, {
+      "id": "bec5768d-3f4e-5d7f-93c2-801e34b7d0fa",
+      "comment": "",
+      "command": "if",
+      "target": "${requiereAcceso}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "97b31a0c-7c2a-576a-a244-71e1c4c54746",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#access-user",
+      "targets": [
+        ["css=#access-user", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "89e2f4b8-3357-5869-b67c-4513f956aa65",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-user\"); field.focus(); field.value = \"selenium.qa\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9a6cfeb5-3443-5b5d-bc74-40ebf33e7da9",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-password\"); field.focus(); field.value = \"Indigo-Selenium-2026\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "01b0b5ae-f065-596e-9283-b6a30394015d",
+      "comment": "",
+      "command": "click",
+      "target": "css=#access-submit",
+      "targets": [
+        ["css=#access-submit", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "31bfc839-e94b-5c60-b632-068d79fd0fc7",
+      "comment": "",
+      "command": "end",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "1f6991cd-9dad-55ac-9b05-9c5ee39388d0",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#workspace-shell",
+      "targets": [
+        ["css=#workspace-shell", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "3d01eed3-b788-5453-a183-451b85ac80af",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#agenda-date\"); field.value = \"2026-10-19\"; field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "8c6929ac-c32b-5f2b-8339-f2dbdd64e5e4",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#calendar-board [data-calendar-id=\"1\"] strong",
+      "targets": [
+        ["css=#calendar-board [data-calendar-id=\"1\"] strong", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "cb85f81f-4e78-50a3-8091-ebea3e49b194",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=#calendar-board [data-calendar-id=\"1\"] strong",
+      "targets": [
+        ["css=#calendar-board [data-calendar-id=\"1\"] strong", "css:finder"]
+      ],
+      "value": "Cliente 01"
+    }]
+  }, {
+    "id": "f46c41ce-12bc-5b27-bb35-8d1332b13fa4",
+    "name": "P03 Vista semanal",
+    "commands": [{
+      "id": "b21dfd2e-7225-5c15-82d3-a2b6fd9c7597",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "76cbf4c4-a9d4-51df-841f-93305980739f",
+      "comment": "",
+      "command": "waitForElementNotPresent",
+      "target": "css=#boot-screen",
+      "targets": [
+        ["css=#boot-screen", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "18185327-c31e-5107-be70-6eb03a9ad519",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return !document.querySelector('#access-screen').hidden;",
+      "targets": [],
+      "value": "requiereAcceso"
+    }, {
+      "id": "44eefb07-a2fa-5e75-89b7-fb5e86b0179d",
+      "comment": "",
+      "command": "if",
+      "target": "${requiereAcceso}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f316f14b-6564-55cd-94d1-2a79d7c44bf8",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#access-user",
+      "targets": [
+        ["css=#access-user", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "dc059684-076c-554b-9503-4ca887e8a625",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-user\"); field.focus(); field.value = \"selenium.qa\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a7ab1c79-2f53-5975-b2b8-8bb0573d28e9",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-password\"); field.focus(); field.value = \"Indigo-Selenium-2026\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "6b8a1ca3-9adb-536f-a0a0-f6e7ec67ecf9",
+      "comment": "",
+      "command": "click",
+      "target": "css=#access-submit",
+      "targets": [
+        ["css=#access-submit", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "c0d52436-f066-593b-b1e3-ca7cb45510d9",
+      "comment": "",
+      "command": "end",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e9acc9b0-4d5e-5094-aba0-c55dfcd6bcf2",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#workspace-shell",
+      "targets": [
+        ["css=#workspace-shell", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "bbcd4643-860e-587c-8527-64922f764947",
+      "comment": "",
+      "command": "click",
+      "target": "css=[data-calendar-mode=\"week\"]",
+      "targets": [
+        ["css=[data-calendar-mode=\"week\"]", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "23a2466b-138b-5f24-9ee6-ebc0034c1a6c",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#calendar-board .calendar-column:nth-child(7)",
+      "targets": [
+        ["css=#calendar-board .calendar-column:nth-child(7)", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "9beb13af-92c8-5d56-aeeb-b8775166b4e8",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=#title-agenda",
+      "targets": [
+        ["css=#title-agenda", "css:finder"]
+      ],
+      "value": "Agenda semanal"
+    }]
+  }, {
+    "id": "1726ebf7-0845-5afb-a9d9-96283877f72f",
+    "name": "P04 Filtro de barbero",
+    "commands": [{
+      "id": "39fb5965-6a40-5d14-99c3-dfee373678c3",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "4a40c830-609e-5a9c-96e9-dcf2195e10e4",
+      "comment": "",
+      "command": "waitForElementNotPresent",
+      "target": "css=#boot-screen",
+      "targets": [
+        ["css=#boot-screen", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "b57a8f10-88c6-50c7-bce0-7a40d1c3ac5b",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return !document.querySelector('#access-screen').hidden;",
+      "targets": [],
+      "value": "requiereAcceso"
+    }, {
+      "id": "04b29598-1dab-51bc-9a61-ff25f00dbbbb",
+      "comment": "",
+      "command": "if",
+      "target": "${requiereAcceso}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "7f23dbe6-c032-5bab-bea7-330e7c400ce7",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#access-user",
+      "targets": [
+        ["css=#access-user", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "f745db68-5f96-5be7-ba7a-132138b063e6",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-user\"); field.focus(); field.value = \"selenium.qa\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "82b8c269-4f03-5310-a6d3-27b3a11234d9",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-password\"); field.focus(); field.value = \"Indigo-Selenium-2026\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "1e62b6d0-5991-53f5-bd8f-0778d2b7b386",
+      "comment": "",
+      "command": "click",
+      "target": "css=#access-submit",
+      "targets": [
+        ["css=#access-submit", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "574c269f-8913-572b-b134-54ebc38502e7",
+      "comment": "",
+      "command": "end",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "57e21e59-5c58-5061-8b29-4198584cfdf6",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#workspace-shell",
+      "targets": [
+        ["css=#workspace-shell", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "687c4106-01ec-5376-9ddf-d4224143bfeb",
+      "comment": "",
+      "command": "select",
+      "target": "css=#calendar-barber",
+      "targets": [
+        ["css=#calendar-barber", "css:finder"]
+      ],
+      "value": "label=Barbero 02"
+    }, {
+      "id": "90bbec81-b5fb-5def-971d-e6cd3b6205e8",
+      "comment": "",
+      "command": "waitForElementNotPresent",
+      "target": "css=#calendar-board .calendar-column:nth-child(2)",
+      "targets": [
+        ["css=#calendar-board .calendar-column:nth-child(2)", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "1348cf9f-a58b-562e-b7f9-0ce7f3a3a721",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=#calendar-board .calendar-column h3",
+      "targets": [
+        ["css=#calendar-board .calendar-column h3", "css:finder"]
+      ],
+      "value": "Barbero 02"
+    }]
+  }, {
+    "id": "e8deadd8-d4df-5aa5-b63b-b4039f41968d",
+    "name": "P05 Búsqueda de cliente",
+    "commands": [{
+      "id": "7f8b9c0d-45c4-59de-b41c-d99e0fbc1a99",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "28adb5d3-06ad-514e-9fc9-29b710fb99ab",
+      "comment": "",
+      "command": "waitForElementNotPresent",
+      "target": "css=#boot-screen",
+      "targets": [
+        ["css=#boot-screen", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "727e61bb-75e3-571f-973c-4b778e2e7aeb",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return !document.querySelector('#access-screen').hidden;",
+      "targets": [],
+      "value": "requiereAcceso"
+    }, {
+      "id": "ea85d079-0daf-54fc-a38a-5b0f43995371",
+      "comment": "",
+      "command": "if",
+      "target": "${requiereAcceso}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "114c676e-6e5f-5814-88e3-9966cb07f5fa",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#access-user",
+      "targets": [
+        ["css=#access-user", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "ea185bbf-d7f8-555d-b30f-1480575bdd13",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-user\"); field.focus(); field.value = \"selenium.qa\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c2cb5e18-eae8-579f-8407-1a359f2e8976",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-password\"); field.focus(); field.value = \"Indigo-Selenium-2026\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "66efeedc-729a-520d-a1c7-f570ee39025a",
+      "comment": "",
+      "command": "click",
+      "target": "css=#access-submit",
+      "targets": [
+        ["css=#access-submit", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "17def487-1730-551c-84a7-ddc26a106f8d",
+      "comment": "",
+      "command": "end",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "856a30f5-a856-5cdc-b6a3-d92708d8ea56",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#workspace-shell",
+      "targets": [
+        ["css=#workspace-shell", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "071a14dd-2481-5172-a037-77cbc226fa6f",
+      "comment": "",
+      "command": "click",
+      "target": "css=[data-view=\"clientes\"]",
+      "targets": [
+        ["css=[data-view=\"clientes\"]", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "5fb65351-4749-573f-ac8b-21fe836598a5",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#title-clientes",
+      "targets": [
+        ["css=#title-clientes", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "b1adbdd6-3204-5f84-8c08-f112e7b7acd8",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#client-search\"); field.focus(); field.value = \"Cliente 01\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ebb0f124-9e26-589b-babc-1f59ae67ecd3",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=#client-visible",
+      "targets": [
+        ["css=#client-visible", "css:finder"]
+      ],
+      "value": "1 registro"
+    }, {
+      "id": "5ae0a0fc-47ea-5f6b-9946-62f41f573a21",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=#client-rows [data-client=\"1\"] strong",
+      "targets": [
+        ["css=#client-rows [data-client=\"1\"] strong", "css:finder"]
+      ],
+      "value": "Cliente 01"
+    }]
+  }, {
+    "id": "0d0d6f1d-b2e4-59ce-bd49-068d976f7928",
+    "name": "P06 Detalle de cliente",
+    "commands": [{
+      "id": "49966357-6e3c-535b-b393-f05d5d5fe73d",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "6edb1f45-6c97-5441-a561-e3dbc4b78e54",
+      "comment": "",
+      "command": "waitForElementNotPresent",
+      "target": "css=#boot-screen",
+      "targets": [
+        ["css=#boot-screen", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "50a55db3-1f94-5097-880d-d195eec97352",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return !document.querySelector('#access-screen').hidden;",
+      "targets": [],
+      "value": "requiereAcceso"
+    }, {
+      "id": "e98795a4-769e-5288-9500-0532d69fc01e",
+      "comment": "",
+      "command": "if",
+      "target": "${requiereAcceso}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a9bcc010-1bdc-5052-b6c5-a76824694037",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#access-user",
+      "targets": [
+        ["css=#access-user", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "147443ae-e9b8-512b-a34a-68f5ac5a7c48",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-user\"); field.focus(); field.value = \"selenium.qa\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0525b96b-eea4-5a53-a1a6-2ce069135bf9",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-password\"); field.focus(); field.value = \"Indigo-Selenium-2026\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a256066c-4935-5f03-a072-7cac224aa030",
+      "comment": "",
+      "command": "click",
+      "target": "css=#access-submit",
+      "targets": [
+        ["css=#access-submit", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "dd3457eb-ca21-5b24-b1d2-60cdc147c9d0",
+      "comment": "",
+      "command": "end",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "bb10dae9-6298-5af7-afdf-5bf224ded898",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#workspace-shell",
+      "targets": [
+        ["css=#workspace-shell", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "c8ca4266-966b-5358-a743-2d1c88de77f4",
+      "comment": "",
+      "command": "click",
+      "target": "css=[data-view=\"clientes\"]",
+      "targets": [
+        ["css=[data-view=\"clientes\"]", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "36e22031-3e4f-53a9-803e-10897b6484f1",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#title-clientes",
+      "targets": [
+        ["css=#title-clientes", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "161f1524-12fe-52db-9c84-b7734d5aa3cd",
+      "comment": "",
+      "command": "click",
+      "target": "css=#client-rows [data-client=\"5\"] strong",
+      "targets": [
+        ["css=#client-rows [data-client=\"5\"] strong", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "34f03cfd-850f-5081-aa42-5a55930d7a2f",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=#customer-name",
+      "targets": [
+        ["css=#customer-name", "css:finder"]
+      ],
+      "value": "Cliente 05"
+    }, {
+      "id": "d1829fed-1ecc-55a4-b623-1c20c90a0e03",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=#customer-note",
+      "targets": [
+        ["css=#customer-note", "css:finder"]
+      ],
+      "value": "Acabado natural y barba corta. Datos ficticios."
+    }]
+  }, {
+    "id": "6c25e3c3-3631-54b5-8bc9-1ae748d432c0",
+    "name": "N01 Contraseña incorrecta",
+    "commands": [{
+      "id": "1dae42d5-d573-5b93-a693-a3bb2114108c",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "98e66c57-0c1d-58a2-a225-9e98be9ea692",
+      "comment": "",
+      "command": "waitForElementNotPresent",
+      "target": "css=#boot-screen",
+      "targets": [
+        ["css=#boot-screen", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "396c616d-f080-5358-84a9-441f26036f2a",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return !document.querySelector('#workspace-shell').hidden;",
+      "targets": [],
+      "value": "sesionActiva"
+    }, {
+      "id": "0f14dba0-2a8f-5bb0-9b01-765eb6d2db29",
+      "comment": "",
+      "command": "if",
+      "target": "${sesionActiva}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "536a66e3-8149-546a-8023-7134d92a8e3d",
+      "comment": "",
+      "command": "click",
+      "target": "css=#logout",
+      "targets": [
+        ["css=#logout", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "dd42c16f-a8e6-5468-9d12-a7faf87427c7",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#access-user",
+      "targets": [
+        ["css=#access-user", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "37fb173c-7312-54b9-bcf2-2d9e99bafae3",
+      "comment": "",
+      "command": "end",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a1d69bed-3083-59c5-a17e-3adf45de937b",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#access-user",
+      "targets": [
+        ["css=#access-user", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "efe2825a-a8c1-531d-989d-7866bfe0253b",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-user\"); field.focus(); field.value = \"selenium.qa\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c2663678-0fcc-5ee5-93ac-5b8bbe7b82b1",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-password\"); field.focus(); field.value = \"Incorrecta-2026\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "48a338e2-9761-54db-bb45-d4a85b178ef9",
+      "comment": "",
+      "command": "click",
+      "target": "css=#access-submit",
+      "targets": [
+        ["css=#access-submit", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "39b00b2f-b4fa-5094-9475-eaaa3b84b2b2",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#access-error",
+      "targets": [
+        ["css=#access-error", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "84af5ecd-2cb2-51f7-b231-e82cfc87972c",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=#access-error",
+      "targets": [
+        ["css=#access-error", "css:finder"]
+      ],
+      "value": "Usuario o contraseña incorrectos."
+    }]
+  }, {
+    "id": "6ba461d3-3e02-5337-a10e-6fb1e8e2d7ac",
+    "name": "N02 Nombre obligatorio",
+    "commands": [{
+      "id": "ef482fc7-dd97-5ff4-95ca-5899e1a812ca",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "04f5b4b0-a05a-5c3c-a2ac-b10789e5f395",
+      "comment": "",
+      "command": "waitForElementNotPresent",
+      "target": "css=#boot-screen",
+      "targets": [
+        ["css=#boot-screen", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "c6c0bc0e-f2b7-5c61-8f89-891fbbd927aa",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return !document.querySelector('#access-screen').hidden;",
+      "targets": [],
+      "value": "requiereAcceso"
+    }, {
+      "id": "b2786704-4dbe-50f2-b07a-993a051ea651",
+      "comment": "",
+      "command": "if",
+      "target": "${requiereAcceso}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3f745922-30fe-56cb-bc7f-9400a28fbe45",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#access-user",
+      "targets": [
+        ["css=#access-user", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "2fb1fd38-16a8-543a-9cfb-df8c4241e965",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-user\"); field.focus(); field.value = \"selenium.qa\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "65da9695-8334-5aa0-a31f-51c0be8b595f",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-password\"); field.focus(); field.value = \"Indigo-Selenium-2026\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d4b6b67c-fd54-519b-9b9c-fd79ab66bcdc",
+      "comment": "",
+      "command": "click",
+      "target": "css=#access-submit",
+      "targets": [
+        ["css=#access-submit", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "5f644c35-8fff-56bd-b337-3627ce0d440f",
+      "comment": "",
+      "command": "end",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a6ed2c0d-daa6-57dd-830c-c3c3fb0218c5",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#workspace-shell",
+      "targets": [
+        ["css=#workspace-shell", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "889544eb-94cb-58d5-ab1c-25026a6ebf28",
+      "comment": "",
+      "command": "click",
+      "target": "css=[data-view=\"clientes\"]",
+      "targets": [
+        ["css=[data-view=\"clientes\"]", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "272ddb99-069f-5730-8c72-9bdeb58da34d",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#title-clientes",
+      "targets": [
+        ["css=#title-clientes", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "9039937e-2cc8-5957-9722-ee6e6ce76a0f",
+      "comment": "",
+      "command": "click",
+      "target": "css=#add-client",
+      "targets": [
+        ["css=#add-client", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "e2cdb101-9fa7-5d0c-bf59-012d1203644c",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#client-dialog[open]",
+      "targets": [
+        ["css=#client-dialog[open]", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "d25b68d2-18d9-55e0-9a72-640c043c45d1",
+      "comment": "",
+      "command": "click",
+      "target": "css=#client-form button[type=\"submit\"]",
+      "targets": [
+        ["css=#client-form button[type=\"submit\"]", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "35b6847f-9e35-5838-9466-3b1c1539ef53",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return document.querySelector('#client-dialog').open && document.querySelector('#new-client-name').validity.valueMissing;",
+      "targets": [],
+      "value": "nombreObligatorio"
+    }, {
+      "id": "89adb33b-e5e5-5a00-87ec-fe64fcb68615",
+      "comment": "",
+      "command": "assert",
+      "target": "nombreObligatorio",
+      "targets": [],
+      "value": "true"
+    }]
+  }, {
+    "id": "8603db44-c802-585e-af04-007e0b1676de",
+    "name": "D01 Hoy abre la fecha actual",
+    "commands": [{
+      "id": "399f9b62-c4f6-5964-9026-25e35bc0d2d5",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "68033f66-fec9-5aad-9b5a-5bd6e02f7988",
+      "comment": "",
+      "command": "waitForElementNotPresent",
+      "target": "css=#boot-screen",
+      "targets": [
+        ["css=#boot-screen", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "d7bb43cd-2388-5b93-88a4-44cca0be813d",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return !document.querySelector('#access-screen').hidden;",
+      "targets": [],
+      "value": "requiereAcceso"
+    }, {
+      "id": "48be0e27-9f06-5016-808c-cb5530b3127a",
+      "comment": "",
+      "command": "if",
+      "target": "${requiereAcceso}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f8cc4029-9b32-581b-b041-c703ad2f4079",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#access-user",
+      "targets": [
+        ["css=#access-user", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "2e515334-0141-5745-b9d1-b9cfb1ca443b",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-user\"); field.focus(); field.value = \"selenium.qa\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "aead568c-4e4a-598f-b41c-5d4f8c0d4761",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-password\"); field.focus(); field.value = \"Indigo-Selenium-2026\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "21532ca1-7deb-53f5-be72-5f74beec08e0",
+      "comment": "",
+      "command": "click",
+      "target": "css=#access-submit",
+      "targets": [
+        ["css=#access-submit", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "225a0578-075a-59e7-a395-f51c76f46646",
+      "comment": "",
+      "command": "end",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "5e331ad1-ec49-5c48-9ae0-02e936988b18",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#workspace-shell",
+      "targets": [
+        ["css=#workspace-shell", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "0bc8ee30-c6cd-5e20-943b-c2df90f27841",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#agenda-date\"); field.value = \"2026-10-19\"; field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "eaabb0aa-a5db-561a-993e-b7a4ca6b6579",
+      "comment": "",
+      "command": "click",
+      "target": "css=#today",
+      "targets": [
+        ["css=#today", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "6b5b19b7-59a4-5f5b-bdfe-280040313b8e",
+      "comment": "",
+      "command": "storeValue",
+      "target": "css=#agenda-date",
+      "targets": [
+        ["css=#agenda-date", "css:finder"]
+      ],
+      "value": "fechaMostrada"
+    }, {
+      "id": "31df9c6c-47d8-5a64-93d5-12e6dac9ef83",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return new Intl.DateTimeFormat('en-CA',{timeZone:'America/Mexico_City', year:'numeric', month:'2-digit', day:'2-digit'}).format(new Date());",
+      "targets": [],
+      "value": "fechaEsperada"
+    }, {
+      "id": "9ac3b879-dded-5a5c-b02b-d2746def691f",
+      "comment": "",
+      "command": "assert",
+      "target": "fechaMostrada",
+      "targets": [],
+      "value": "${fechaEsperada}"
+    }]
+  }, {
+    "id": "8aea1622-0b5f-5768-9df7-6333d790b1f6",
+    "name": "D02 Buscar con espacios externos",
+    "commands": [{
+      "id": "00f43a14-aa78-5165-b931-ca16392b0312",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "072f5430-0f07-5e71-a2b9-9f34ffbc1104",
+      "comment": "",
+      "command": "waitForElementNotPresent",
+      "target": "css=#boot-screen",
+      "targets": [
+        ["css=#boot-screen", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "8d2e3b92-b1bb-5bb9-baea-1d903f93a150",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return !document.querySelector('#access-screen').hidden;",
+      "targets": [],
+      "value": "requiereAcceso"
+    }, {
+      "id": "4dd674e2-ac67-5429-9c4d-affc0ba49b50",
+      "comment": "",
+      "command": "if",
+      "target": "${requiereAcceso}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "24aac198-480a-5c0d-9977-2f94055bb577",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#access-user",
+      "targets": [
+        ["css=#access-user", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "f2ecf201-d994-5202-9e05-439398a6fdca",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-user\"); field.focus(); field.value = \"selenium.qa\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ed424d33-7427-5465-948c-0920a7a8650a",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-password\"); field.focus(); field.value = \"Indigo-Selenium-2026\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "520c8337-01b2-509b-879b-dd45cfc9f24e",
+      "comment": "",
+      "command": "click",
+      "target": "css=#access-submit",
+      "targets": [
+        ["css=#access-submit", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "ec5a587d-920d-5c16-9ea5-02829f60fc9b",
+      "comment": "",
+      "command": "end",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c2e66f6b-928b-525f-b9ae-e0f428a15e04",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#workspace-shell",
+      "targets": [
+        ["css=#workspace-shell", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "7d60a5ca-c1c2-5d76-9e8d-dadb5490c19c",
+      "comment": "",
+      "command": "click",
+      "target": "css=[data-view=\"clientes\"]",
+      "targets": [
+        ["css=[data-view=\"clientes\"]", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "96e16f06-2a81-5deb-bde0-742783cd2115",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#title-clientes",
+      "targets": [
+        ["css=#title-clientes", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "5351b708-8ea2-5cb9-b8a6-bbf4fc54cfc7",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector('#client-search'); field.value = String.fromCharCode(32) + 'Cliente 01' + String.fromCharCode(32); field.dispatchEvent(new Event('input', {bubbles: true})); return field.value.length;",
+      "targets": [],
+      "value": "longitudBusqueda"
+    }, {
+      "id": "e5d3bf9e-c115-54e2-a555-8cb6f144d448",
+      "comment": "",
+      "command": "assert",
+      "target": "longitudBusqueda",
+      "targets": [],
+      "value": "12"
+    }, {
+      "id": "75022e45-2db5-5616-82f1-fe4a37d68ff9",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=#client-visible",
+      "targets": [
+        ["css=#client-visible", "css:finder"]
+      ],
+      "value": "1 registro"
+    }]
+  }, {
+    "id": "8a8512fb-9936-5227-bc6e-110f2ef0a8aa",
+    "name": "P07 Búsqueda por nombre de producto",
+    "commands": [{
+      "id": "4a965e16-1453-5ff6-8ed3-f7ed05fade13",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "fa826a0d-ba21-5714-ad68-3270936fc506",
+      "comment": "",
+      "command": "waitForElementNotPresent",
+      "target": "css=#boot-screen",
+      "targets": [
+        ["css=#boot-screen", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "236a093b-db1e-5ea8-9f41-a4b6ca4e85c7",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return !document.querySelector('#access-screen').hidden;",
+      "targets": [],
+      "value": "requiereAcceso"
+    }, {
+      "id": "c86f9d33-6de3-5932-a5a0-78ed6eb2566f",
+      "comment": "",
+      "command": "if",
+      "target": "${requiereAcceso}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e8a34beb-7a47-50bb-9380-352118d373f8",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#access-user",
+      "targets": [
+        ["css=#access-user", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "b7b0e0c1-4595-5c7c-8357-a5ed6b6384bd",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-user\"); field.focus(); field.value = \"selenium.qa\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "7ee19d99-a127-51ef-85d8-f3524718f70c",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-password\"); field.focus(); field.value = \"Indigo-Selenium-2026\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9abea098-abeb-5d39-a4ba-9f3087e26bc9",
+      "comment": "",
+      "command": "click",
+      "target": "css=#access-submit",
+      "targets": [
+        ["css=#access-submit", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "478bf8ff-b630-52d8-8aa1-08d38217c535",
+      "comment": "",
+      "command": "end",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "5b07cdc8-cb67-522c-a9fa-94b0cf81bda7",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#workspace-shell",
+      "targets": [
+        ["css=#workspace-shell", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "d8061178-c98f-55d6-8c99-07e30151a28f",
+      "comment": "",
+      "command": "click",
+      "target": "css=[data-view=\"inventario\"]",
+      "targets": [
+        ["css=[data-view=\"inventario\"]", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "1f7d3c89-1f86-56d3-b8b2-2a36570248b9",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#title-inventario",
+      "targets": [
+        ["css=#title-inventario", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "ed5b0d6b-ac1f-5abc-9cd1-2d56459a3664",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#inventory-search\"); field.focus(); field.value = \"Cera mate\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "24e948b1-81bd-5498-920f-699e36c6f5ff",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=#inventory-rows tr:first-child td:nth-child(2)",
+      "targets": [
+        ["css=#inventory-rows tr:first-child td:nth-child(2)", "css:finder"]
+      ],
+      "value": "PR-001"
+    }]
+  }, {
+    "id": "ba313d53-1510-545c-bb8b-ec5f352f6c37",
+    "name": "P08 Filtro de existencias bajas",
+    "commands": [{
+      "id": "05d80030-b18b-5f37-bbfc-2c34ce48a511",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "bd07c079-d544-5f2f-8905-c3b813f5721e",
+      "comment": "",
+      "command": "waitForElementNotPresent",
+      "target": "css=#boot-screen",
+      "targets": [
+        ["css=#boot-screen", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "57827bbb-7fd0-5dd6-a733-eaf1065069fc",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return !document.querySelector('#access-screen').hidden;",
+      "targets": [],
+      "value": "requiereAcceso"
+    }, {
+      "id": "8f39c16a-9cd4-549b-b502-6038d7fdddb4",
+      "comment": "",
+      "command": "if",
+      "target": "${requiereAcceso}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "4f365b84-0af3-5bbe-bb16-c3e06457ac67",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#access-user",
+      "targets": [
+        ["css=#access-user", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "48b95515-9652-5a2c-ba07-a478a0eacbeb",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-user\"); field.focus(); field.value = \"selenium.qa\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "aa238085-ac14-52b5-bd42-d47b7bb492fd",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-password\"); field.focus(); field.value = \"Indigo-Selenium-2026\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9a6f71e9-fd4a-58fe-a534-d2aeb8eaeab7",
+      "comment": "",
+      "command": "click",
+      "target": "css=#access-submit",
+      "targets": [
+        ["css=#access-submit", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "2189f35d-1c8d-53b8-9166-d3b11e27bc91",
+      "comment": "",
+      "command": "end",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a21b40bf-efdb-5426-9628-07daa23c16ea",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#workspace-shell",
+      "targets": [
+        ["css=#workspace-shell", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "a9d6ece0-d797-5209-9361-be0bfcbca098",
+      "comment": "",
+      "command": "click",
+      "target": "css=[data-view=\"inventario\"]",
+      "targets": [
+        ["css=[data-view=\"inventario\"]", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "74b9f3d5-a6f7-5bc8-b536-87000e0dd874",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#title-inventario",
+      "targets": [
+        ["css=#title-inventario", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "ba7ef397-96dc-5b15-a351-02717ca81c81",
+      "comment": "",
+      "command": "click",
+      "target": "css=[data-stock=\"low\"]",
+      "targets": [
+        ["css=[data-stock=\"low\"]", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "9ad2283e-1bcf-5904-b53e-83e62bc5597b",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var rows = document.querySelector('#inventory-rows').textContent; return rows.includes('Cera mate') && !rows.includes('Pomada clásica');",
+      "targets": [],
+      "value": "filtroBajo"
+    }, {
+      "id": "1c64c672-12ca-5c97-a93e-05f8385a7ceb",
+      "comment": "",
+      "command": "assert",
+      "target": "filtroBajo",
+      "targets": [],
+      "value": "true"
+    }]
+  }, {
+    "id": "4a63295f-f3b4-5404-b7f0-843c9b6a7517",
+    "name": "P09 Servicio añadido al carrito",
+    "commands": [{
+      "id": "9dcdab74-e9e6-5751-a4ac-aa5d9c469173",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ed2216de-5a74-5e26-ac65-5d0453eb0b70",
+      "comment": "",
+      "command": "waitForElementNotPresent",
+      "target": "css=#boot-screen",
+      "targets": [
+        ["css=#boot-screen", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "3dd1d4dd-6058-5040-8d26-bf35d8a3933f",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return !document.querySelector('#access-screen').hidden;",
+      "targets": [],
+      "value": "requiereAcceso"
+    }, {
+      "id": "03ef35e1-1b7e-5026-8794-70cfc07e0302",
+      "comment": "",
+      "command": "if",
+      "target": "${requiereAcceso}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ba6d61e2-9b69-56f3-a68b-a6e867e131ee",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#access-user",
+      "targets": [
+        ["css=#access-user", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "790338e9-03c9-5a8f-85e2-665a7911efbb",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-user\"); field.focus(); field.value = \"selenium.qa\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d0722804-0fc6-53f4-aa1a-a62f7d26ab6c",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-password\"); field.focus(); field.value = \"Indigo-Selenium-2026\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "032372a0-2684-5ee6-a9f1-084ea72d6f1d",
+      "comment": "",
+      "command": "click",
+      "target": "css=#access-submit",
+      "targets": [
+        ["css=#access-submit", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "90b3a73e-cff6-5894-85d6-50f51f8ef264",
+      "comment": "",
+      "command": "end",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "690818da-2412-57b9-8b85-73cbd291426e",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#workspace-shell",
+      "targets": [
+        ["css=#workspace-shell", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "813a2f20-53ba-5050-bf61-abc702751623",
+      "comment": "",
+      "command": "click",
+      "target": "css=[data-view=\"pos\"]",
+      "targets": [
+        ["css=[data-view=\"pos\"]", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "e92f2450-1c7e-521f-a23b-c445db852d00",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#title-pos",
+      "targets": [
+        ["css=#title-pos", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "1b4afca8-4be0-5b32-b6d5-1a6af7cbcfd6",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#catalog-search\"); field.focus(); field.value = \"Corte clásico\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "5565de8d-9884-5fec-9516-c19743d4e324",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#service-grid [data-add=\"1\"]",
+      "targets": [
+        ["css=#service-grid [data-add=\"1\"]", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "4aa45f50-8014-5471-ad12-757e8f7cd37e",
+      "comment": "",
+      "command": "click",
+      "target": "css=#service-grid [data-add=\"1\"]",
+      "targets": [
+        ["css=#service-grid [data-add=\"1\"]", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "a44a22d6-7e2c-5267-82c2-60cdd53361aa",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=#order-total",
+      "targets": [
+        ["css=#order-total", "css:finder"]
+      ],
+      "value": "$250.00"
+    }]
+  }, {
+    "id": "dbc01087-b14d-5ac0-b119-13829f9ef886",
+    "name": "P10 Turno de caja abierto",
+    "commands": [{
+      "id": "35550118-2aec-566f-8cab-162f3510e542",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "88b7c938-a0cf-5991-a4c3-2769e21c78fd",
+      "comment": "",
+      "command": "waitForElementNotPresent",
+      "target": "css=#boot-screen",
+      "targets": [
+        ["css=#boot-screen", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "dee85942-57fb-5c98-972e-5a42c04e3a02",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return !document.querySelector('#access-screen').hidden;",
+      "targets": [],
+      "value": "requiereAcceso"
+    }, {
+      "id": "adb25c5f-f7ab-5ef3-ae0e-10b1b2f829b0",
+      "comment": "",
+      "command": "if",
+      "target": "${requiereAcceso}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "faf3e16e-9107-5835-892e-8266cc015ffa",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#access-user",
+      "targets": [
+        ["css=#access-user", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "671ce93c-e1c4-5b5e-beb3-bfa1b49e4f3a",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-user\"); field.focus(); field.value = \"selenium.qa\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "8be5467c-7393-53a9-a2f6-0ad694244913",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-password\"); field.focus(); field.value = \"Indigo-Selenium-2026\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c8cef50e-be6c-5654-bcaf-2c88e2734a6b",
+      "comment": "",
+      "command": "click",
+      "target": "css=#access-submit",
+      "targets": [
+        ["css=#access-submit", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "316f9187-77c7-5779-9c42-131a19c3b7da",
+      "comment": "",
+      "command": "end",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e5f24a94-5cab-5b4a-a18b-cb34c9cae3c4",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#workspace-shell",
+      "targets": [
+        ["css=#workspace-shell", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "8f59fb1d-5d2e-56f9-8523-14af75730031",
+      "comment": "",
+      "command": "click",
+      "target": "css=[data-view=\"pos\"]",
+      "targets": [
+        ["css=[data-view=\"pos\"]", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "8604110c-7a1e-5662-baf8-917d9e7df0a3",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#title-pos",
+      "targets": [
+        ["css=#title-pos", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "0132f624-7ba5-520e-b32a-a366cbe24b29",
+      "comment": "",
+      "command": "click",
+      "target": "css=#show-cash-history",
+      "targets": [
+        ["css=#show-cash-history", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "2eee3988-79d0-52bc-babe-19db10886f49",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#cash-history-dialog[open]",
+      "targets": [
+        ["css=#cash-history-dialog[open]", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "a96a822c-09ef-555a-8bcc-dc87faba5f45",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=#cash-history-body .cash-turn:first-child .pill",
+      "targets": [
+        ["css=#cash-history-body .cash-turn:first-child .pill", "css:finder"]
+      ],
+      "value": "Abierto"
+    }, {
+      "id": "da6511da-1087-595f-a952-4458aa0b51e5",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=#cash-history-body .cash-turn:first-child .cash-pair:nth-of-type(2) b",
+      "targets": [
+        ["css=#cash-history-body .cash-turn:first-child .cash-pair:nth-of-type(2) b", "css:finder"]
+      ],
+      "value": "$100.00"
+    }]
+  }, {
+    "id": "593f83f6-e9bb-5519-b2ef-247449056fe6",
+    "name": "P11 Venta con tarjeta",
+    "commands": [{
+      "id": "5fb368d4-4015-5ccd-95b8-26cc4ec341c4",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d9bd7692-5174-57e4-9231-e47887e13bbc",
+      "comment": "",
+      "command": "waitForElementNotPresent",
+      "target": "css=#boot-screen",
+      "targets": [
+        ["css=#boot-screen", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "76a4ca7f-1601-5265-8456-c4514b909ff8",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return !document.querySelector('#access-screen').hidden;",
+      "targets": [],
+      "value": "requiereAcceso"
+    }, {
+      "id": "91952f0c-087b-5573-9b33-27a00e3056c7",
+      "comment": "",
+      "command": "if",
+      "target": "${requiereAcceso}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "314881f5-35f4-5a47-b232-a994de8210a0",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#access-user",
+      "targets": [
+        ["css=#access-user", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "e5bb9e1e-b1e2-5574-877e-a50938d0945c",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-user\"); field.focus(); field.value = \"selenium.qa\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "89689db2-1e58-55cc-b77a-d0739dbf4ccd",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-password\"); field.focus(); field.value = \"Indigo-Selenium-2026\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "78149db8-1155-5d1c-8644-014f4fcf90fe",
+      "comment": "",
+      "command": "click",
+      "target": "css=#access-submit",
+      "targets": [
+        ["css=#access-submit", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "9ea33051-632c-5c23-98bd-4383fe79244d",
+      "comment": "",
+      "command": "end",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c1eec98b-5c5f-5c46-94da-d8ee387b8657",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#workspace-shell",
+      "targets": [
+        ["css=#workspace-shell", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "64be627f-394f-58d7-a4c0-19bf5376417a",
+      "comment": "",
+      "command": "click",
+      "target": "css=[data-view=\"pos\"]",
+      "targets": [
+        ["css=[data-view=\"pos\"]", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "a1f921e4-6044-5703-929a-52b52529b8e3",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#title-pos",
+      "targets": [
+        ["css=#title-pos", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "b749a5b0-9290-5548-9313-2a464f95e501",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#catalog-search\"); field.focus(); field.value = \"Corte clásico\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b7b82237-0aae-59b3-bf05-ef53a8b0780f",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#service-grid [data-add=\"1\"]",
+      "targets": [
+        ["css=#service-grid [data-add=\"1\"]", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "f83ea4d6-95b7-51ff-b70d-ec3c0b2e8951",
+      "comment": "",
+      "command": "click",
+      "target": "css=#service-grid [data-add=\"1\"]",
+      "targets": [
+        ["css=#service-grid [data-add=\"1\"]", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "227f3505-07d1-533e-a4a8-73786521bdaa",
+      "comment": "",
+      "command": "click",
+      "target": "css=#checkout",
+      "targets": [
+        ["css=#checkout", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "30dc2c61-a209-55e8-be2e-dbaca9abfd45",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#payment-dialog[open]",
+      "targets": [
+        ["css=#payment-dialog[open]", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "2e1742c3-a54e-52f7-b799-7da7673c5e2a",
+      "comment": "",
+      "command": "select",
+      "target": "css=#payment-method",
+      "targets": [
+        ["css=#payment-method", "css:finder"]
+      ],
+      "value": "label=Tarjeta"
+    }, {
+      "id": "f72d2124-523d-55f5-9a37-edbba572db4b",
+      "comment": "",
+      "command": "click",
+      "target": "css=#payment-form button[type=\"submit\"]",
+      "targets": [
+        ["css=#payment-form button[type=\"submit\"]", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "d37b19b7-c56e-563f-8396-babb7cde7d84",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#receipt-dialog[open]",
+      "targets": [
+        ["css=#receipt-dialog[open]", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "f4dd45dd-c3e2-5fc2-8e02-916404eab178",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var receipt = document.querySelector('#receipt-body').textContent; return receipt.includes('Tarjeta') && receipt.includes('$250.00');",
+      "targets": [],
+      "value": "pagoRegistrado"
+    }, {
+      "id": "87fcb501-72c4-59ec-a715-23cc54943972",
+      "comment": "",
+      "command": "assert",
+      "target": "pagoRegistrado",
+      "targets": [],
+      "value": "true"
+    }]
+  }, {
+    "id": "ea0e746b-fbb9-5e8c-8802-8f54e9c9105b",
+    "name": "P12 Búsqueda de ticket por folio",
+    "commands": [{
+      "id": "459df21f-48be-54ee-96d8-2339943ae845",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a6320833-99de-56c7-98ca-0c69a83fe7b9",
+      "comment": "",
+      "command": "waitForElementNotPresent",
+      "target": "css=#boot-screen",
+      "targets": [
+        ["css=#boot-screen", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "92e4dd86-6aaf-5df3-8fc1-cba0b7a3cd89",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return !document.querySelector('#access-screen').hidden;",
+      "targets": [],
+      "value": "requiereAcceso"
+    }, {
+      "id": "56620d47-2cf8-585a-b9b7-5089ad5d7d86",
+      "comment": "",
+      "command": "if",
+      "target": "${requiereAcceso}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "25fec2f9-fc16-5ab9-a246-e6387bcc890e",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#access-user",
+      "targets": [
+        ["css=#access-user", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "80145f82-0c94-5eec-833d-5a9188bfb3d1",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-user\"); field.focus(); field.value = \"selenium.qa\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "1864b9e5-5b70-5c3e-80cf-8b6d981df764",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-password\"); field.focus(); field.value = \"Indigo-Selenium-2026\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "de3878d6-e15d-5902-a9a9-6ceb0f2de377",
+      "comment": "",
+      "command": "click",
+      "target": "css=#access-submit",
+      "targets": [
+        ["css=#access-submit", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "c31f55ef-8f58-517e-b0cc-429894a2c7a1",
+      "comment": "",
+      "command": "end",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0d1d291d-ed7d-520d-9dcf-34d6bbfd1fc7",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#workspace-shell",
+      "targets": [
+        ["css=#workspace-shell", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "0479fc99-2ccf-54e7-a697-e8718a403755",
+      "comment": "",
+      "command": "click",
+      "target": "css=[data-view=\"pos\"]",
+      "targets": [
+        ["css=[data-view=\"pos\"]", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "483089d7-ae69-5f6c-b99d-ba624a62d80b",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#title-pos",
+      "targets": [
+        ["css=#title-pos", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "6205d2d3-e622-51b4-953a-6cacc5afde1b",
+      "comment": "",
+      "command": "click",
+      "target": "css=#show-tickets",
+      "targets": [
+        ["css=#show-tickets", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "c9ea6637-e768-5714-a9c9-0efa2839b455",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#tickets-dialog[open]",
+      "targets": [
+        ["css=#tickets-dialog[open]", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "e0946de0-edea-5e98-a7dd-818015f9be4b",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#ticket-rows [data-ticket=\"1\"]",
+      "targets": [
+        ["css=#ticket-rows [data-ticket=\"1\"]", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "7fc03e2a-dc29-55cb-b690-b953be2841f4",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#ticket-query\"); field.focus(); field.value = \"V-1\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "1bed6d3c-3a94-5305-aff2-5f1112026b84",
+      "comment": "",
+      "command": "click",
+      "target": "css=#ticket-search button[type=\"submit\"]",
+      "targets": [
+        ["css=#ticket-search button[type=\"submit\"]", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "71ce27c3-2599-57b8-85b9-4ca4ac7aa44b",
+      "comment": "",
+      "command": "waitForElementNotPresent",
+      "target": "css=#ticket-rows tr:nth-child(2)",
+      "targets": [
+        ["css=#ticket-rows tr:nth-child(2)", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "fdc3e525-b737-591a-831a-b1e074575617",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=#ticket-rows tr:first-child td:first-child",
+      "targets": [
+        ["css=#ticket-rows tr:first-child td:first-child", "css:finder"]
+      ],
+      "value": "V-1"
+    }]
+  }, {
+    "id": "a10801b1-5501-51ca-b11f-190ca3a56f19",
+    "name": "N03 Efectivo insuficiente",
+    "commands": [{
+      "id": "de49fb82-6986-5350-b109-f578b34c2a02",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "fde78e23-ac65-517a-9907-c7c6b90da510",
+      "comment": "",
+      "command": "waitForElementNotPresent",
+      "target": "css=#boot-screen",
+      "targets": [
+        ["css=#boot-screen", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "f4b01f7a-d031-51c7-b58f-dc1bbbc6e18f",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return !document.querySelector('#access-screen').hidden;",
+      "targets": [],
+      "value": "requiereAcceso"
+    }, {
+      "id": "9ecba1e9-8c62-590c-baaa-9be52738abaf",
+      "comment": "",
+      "command": "if",
+      "target": "${requiereAcceso}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "af83031c-ec21-5bb0-b323-1e0de48f9ce9",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#access-user",
+      "targets": [
+        ["css=#access-user", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "9ac67060-8aae-56a1-b06c-10c4bc6c7889",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-user\"); field.focus(); field.value = \"selenium.qa\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "42bd8bee-fbcd-5038-98cf-dae6e5f8d1e6",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-password\"); field.focus(); field.value = \"Indigo-Selenium-2026\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ba4c0ed1-f8c1-5f99-8f3a-00ca71884141",
+      "comment": "",
+      "command": "click",
+      "target": "css=#access-submit",
+      "targets": [
+        ["css=#access-submit", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "a14987a7-95b0-51c8-a046-5fc6a8d09573",
+      "comment": "",
+      "command": "end",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0e961533-68ff-534a-a9f6-ea1306e589dd",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#workspace-shell",
+      "targets": [
+        ["css=#workspace-shell", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "0df2ae61-2586-5d26-8ad0-c3b9d9cbd065",
+      "comment": "",
+      "command": "click",
+      "target": "css=[data-view=\"pos\"]",
+      "targets": [
+        ["css=[data-view=\"pos\"]", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "38d8d40d-705e-5701-a9aa-f185f078ede4",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#title-pos",
+      "targets": [
+        ["css=#title-pos", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "3b302b47-59d2-5443-b22f-2b6561d34f9f",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#catalog-search\"); field.focus(); field.value = \"Corte clásico\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f7f4cbb4-09de-51b6-8d78-39f9324809fe",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#service-grid [data-add=\"1\"]",
+      "targets": [
+        ["css=#service-grid [data-add=\"1\"]", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "b0a2899e-58a4-527b-8e7a-c4bdcb263549",
+      "comment": "",
+      "command": "click",
+      "target": "css=#service-grid [data-add=\"1\"]",
+      "targets": [
+        ["css=#service-grid [data-add=\"1\"]", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "32eef265-1d71-50e3-a733-95443aa0a892",
+      "comment": "",
+      "command": "click",
+      "target": "css=#checkout",
+      "targets": [
+        ["css=#checkout", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "884a090e-99cd-542d-9601-2f8d9b466620",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#payment-dialog[open]",
+      "targets": [
+        ["css=#payment-dialog[open]", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "24a8ee53-894d-560a-9651-f2bf56ca0dce",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#received\"); field.focus(); field.value = \"100\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "1c78e502-86ca-5a3b-8526-543501fab139",
+      "comment": "",
+      "command": "click",
+      "target": "css=#payment-form button[type=\"submit\"]",
+      "targets": [
+        ["css=#payment-form button[type=\"submit\"]", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "c972e5bf-0016-5268-b17b-2225e4f94a2a",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#payment-error:not([hidden])",
+      "targets": [
+        ["css=#payment-error:not([hidden])", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "bbd930ae-caa0-5c10-98e9-b2984ea2764d",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=#payment-error:not([hidden])",
+      "targets": [
+        ["css=#payment-error:not([hidden])", "css:finder"]
+      ],
+      "value": "El efectivo recibido no cubre el total."
+    }]
+  }, {
+    "id": "6cdeb171-ffca-583c-8f04-4a012a9384a6",
+    "name": "D03 Buscar inventario por código",
+    "commands": [{
+      "id": "51903602-c2fc-5c39-9234-c1ca569f8532",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "436322d8-cf88-5572-b6d3-ff70c6f393dc",
+      "comment": "",
+      "command": "waitForElementNotPresent",
+      "target": "css=#boot-screen",
+      "targets": [
+        ["css=#boot-screen", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "b1ac159d-ad8f-5bad-93aa-a6d34f43a1db",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return !document.querySelector('#access-screen').hidden;",
+      "targets": [],
+      "value": "requiereAcceso"
+    }, {
+      "id": "b69c0ec1-685a-543e-a70a-30f3c03d53f2",
+      "comment": "",
+      "command": "if",
+      "target": "${requiereAcceso}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "bc16fd87-5c98-5872-b475-556ff51469d0",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#access-user",
+      "targets": [
+        ["css=#access-user", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "de3e05c0-37f3-5d1f-a48b-c544dea534e1",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-user\"); field.focus(); field.value = \"selenium.qa\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9c3574bb-b771-5283-b4fe-ea5a40f93229",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-password\"); field.focus(); field.value = \"Indigo-Selenium-2026\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "36383e2a-e7e0-5df0-940d-ced3083b3188",
+      "comment": "",
+      "command": "click",
+      "target": "css=#access-submit",
+      "targets": [
+        ["css=#access-submit", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "7408d005-3036-5e1d-811d-3aea55195d66",
+      "comment": "",
+      "command": "end",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3ad82ccd-90ad-5983-8bfd-c9b0e455ec79",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#workspace-shell",
+      "targets": [
+        ["css=#workspace-shell", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "4a7e3621-4865-5d02-b40c-7a3e42ee9d8a",
+      "comment": "",
+      "command": "click",
+      "target": "css=[data-view=\"inventario\"]",
+      "targets": [
+        ["css=[data-view=\"inventario\"]", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "7c5e24ba-bd37-5153-9d6a-c07d427c6580",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#title-inventario",
+      "targets": [
+        ["css=#title-inventario", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "e024d26b-f6e4-51de-9bef-e1d1f356859b",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#inventory-search\"); field.focus(); field.value = \"PR-001\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d9376628-4304-5f33-8567-f51f461c4c52",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var row = document.querySelector('#inventory-rows tr'); return row.textContent.includes('Cera mate') ? 'Cera mate' : row.textContent.trim();",
+      "targets": [],
+      "value": "productoMostrado"
+    }, {
+      "id": "504ba67f-0ee1-5c51-bbc6-9bd66fa08cfa",
+      "comment": "",
+      "command": "assert",
+      "target": "productoMostrado",
+      "targets": [],
+      "value": "Cera mate"
+    }]
+  }, {
+    "id": "e1bb8e0b-faaf-5c18-9a56-95fb3a443473",
+    "name": "D04 Vaciar limpia el filtro",
+    "commands": [{
+      "id": "60a054b6-3d02-52be-8b81-2307c28535da",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "7636c45e-8b22-5e3d-8eb6-c591ca2e670b",
+      "comment": "",
+      "command": "waitForElementNotPresent",
+      "target": "css=#boot-screen",
+      "targets": [
+        ["css=#boot-screen", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "f3f021f4-4c5f-548c-8aca-253442e6d7c4",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return !document.querySelector('#access-screen').hidden;",
+      "targets": [],
+      "value": "requiereAcceso"
+    }, {
+      "id": "212a47ac-fe7b-5910-81ee-c19a2f6bef78",
+      "comment": "",
+      "command": "if",
+      "target": "${requiereAcceso}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "7624f769-9ca8-5a87-9f91-fa59f76f2cd9",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#access-user",
+      "targets": [
+        ["css=#access-user", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "95510fac-8e77-538e-9296-a9165c5f03d3",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-user\"); field.focus(); field.value = \"selenium.qa\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "499d544b-aeab-5f53-832d-d6ce0327f6ae",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-password\"); field.focus(); field.value = \"Indigo-Selenium-2026\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "8c1f3a7a-c9b3-5c3a-9d75-68f8b5b291eb",
+      "comment": "",
+      "command": "click",
+      "target": "css=#access-submit",
+      "targets": [
+        ["css=#access-submit", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "a6ea6bbb-5f6e-55f9-bcc5-ae353f08be77",
+      "comment": "",
+      "command": "end",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "feedca13-31c1-5bcc-aa43-c1cb0eb7dd12",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#workspace-shell",
+      "targets": [
+        ["css=#workspace-shell", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "7b74676a-180e-53a9-82fb-9ccabe04275c",
+      "comment": "",
+      "command": "click",
+      "target": "css=[data-view=\"pos\"]",
+      "targets": [
+        ["css=[data-view=\"pos\"]", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "000613af-65fe-5533-a155-05354f5e14e6",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#title-pos",
+      "targets": [
+        ["css=#title-pos", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "d552b554-e0c9-5e76-a92c-739cf4f1b72c",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#catalog-search\"); field.focus(); field.value = \"Corte clásico\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "dd409c6c-eb1e-552f-bb1c-7ff86edac6eb",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#service-grid [data-add=\"1\"]",
+      "targets": [
+        ["css=#service-grid [data-add=\"1\"]", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "f523389c-04d0-5f66-8228-f33ff90c5f09",
+      "comment": "",
+      "command": "click",
+      "target": "css=#service-grid [data-add=\"1\"]",
+      "targets": [
+        ["css=#service-grid [data-add=\"1\"]", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "e82892fe-fc6f-5df0-bbdc-391286abe50b",
+      "comment": "",
+      "command": "click",
+      "target": "css=#clear-order",
+      "targets": [
+        ["css=#clear-order", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "192e78a5-2024-5116-b02e-2789d7c0d2bf",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=#order-total",
+      "targets": [
+        ["css=#order-total", "css:finder"]
+      ],
+      "value": "$0.00"
+    }, {
+      "id": "47062b4c-dbfb-5074-b4c7-dd5a06f9ad61",
+      "comment": "",
+      "command": "assertValue",
+      "target": "css=#catalog-search",
+      "targets": [
+        ["css=#catalog-search", "css:finder"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "6275042f-6c3c-5776-9d82-91fd1a4fa5a7",
+    "name": "D05 Buscar tickets por fecha",
+    "commands": [{
+      "id": "4f769486-3c40-5eff-bad7-9161e732a8cb",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "4e235213-0bf7-5c68-9dda-9dba61913df1",
+      "comment": "",
+      "command": "waitForElementNotPresent",
+      "target": "css=#boot-screen",
+      "targets": [
+        ["css=#boot-screen", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "b375a9e0-bea2-5a13-b1dc-f990384d4799",
+      "comment": "",
+      "command": "executeScript",
+      "target": "return !document.querySelector('#access-screen').hidden;",
+      "targets": [],
+      "value": "requiereAcceso"
+    }, {
+      "id": "5e2e7a98-0cf0-5e11-81af-a44ab15d4650",
+      "comment": "",
+      "command": "if",
+      "target": "${requiereAcceso}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3330db4b-09b7-5887-aa40-89fa06f97152",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#access-user",
+      "targets": [
+        ["css=#access-user", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "cb2785ec-cc39-5e14-a898-2ac0c44f33dd",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-user\"); field.focus(); field.value = \"selenium.qa\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "895472e3-695b-5d15-83eb-8c641b4f54f5",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#access-password\"); field.focus(); field.value = \"Indigo-Selenium-2026\"; field.dispatchEvent(new Event('input', {bubbles: true})); field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2140d692-2524-5a12-95a6-bb7d4ee05c67",
+      "comment": "",
+      "command": "click",
+      "target": "css=#access-submit",
+      "targets": [
+        ["css=#access-submit", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "e635f06a-1f9e-5848-a4db-533e9ad86883",
+      "comment": "",
+      "command": "end",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "058d9074-603e-522f-9ce7-d06b5a073877",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#workspace-shell",
+      "targets": [
+        ["css=#workspace-shell", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "7b1c5640-5f4e-5c15-a605-31b70859da3f",
+      "comment": "",
+      "command": "click",
+      "target": "css=[data-view=\"pos\"]",
+      "targets": [
+        ["css=[data-view=\"pos\"]", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "f9521eb1-f11a-500d-8876-76bac1970348",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#title-pos",
+      "targets": [
+        ["css=#title-pos", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "55f2d8da-3cb9-5d8c-911e-af94611423ab",
+      "comment": "",
+      "command": "click",
+      "target": "css=#show-tickets",
+      "targets": [
+        ["css=#show-tickets", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "0b4a9e65-fa47-504d-a271-eb95662452ed",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#tickets-dialog[open]",
+      "targets": [
+        ["css=#tickets-dialog[open]", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "cc35dd66-8d73-5f3a-ae40-6a5fbfe8288f",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#ticket-rows [data-ticket=\"1\"]",
+      "targets": [
+        ["css=#ticket-rows [data-ticket=\"1\"]", "css:finder"]
+      ],
+      "value": "5000"
+    }, {
+      "id": "abe34858-739c-5cb9-aec5-9ccd1dc5718e",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var field = document.querySelector(\"#ticket-date\"); field.value = \"2000-01-01\"; field.dispatchEvent(new Event('change', {bubbles: true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9653b735-16a5-5859-92f5-9c781cd017e4",
+      "comment": "",
+      "command": "click",
+      "target": "css=#ticket-search button[type=\"submit\"]",
+      "targets": [
+        ["css=#ticket-search button[type=\"submit\"]", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "6d1b2304-750e-5921-91fa-f2930741bbf6",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#ticket-rows .table-empty",
+      "targets": [
+        ["css=#ticket-rows .table-empty", "css:finder"]
+      ],
+      "value": "3000"
+    }, {
+      "id": "d2a25d8c-7d0d-57fa-8e65-3614d2aa272f",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=#ticket-rows .table-empty",
+      "targets": [
+        ["css=#ticket-rows .table-empty", "css:finder"]
+      ],
+      "value": "No hay tickets para esta búsqueda."
+    }]
+  }],
+  "suites": [{
+    "id": "c68cb074-a6b7-5d8f-be48-9c60576b9cd9",
+    "name": "Clientes y agenda",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["67093465-099b-5dd1-8428-a19ce1d69569", "1bd4bf0d-0de5-5da7-95da-6cddbc361ef1", "f46c41ce-12bc-5b27-bb35-8d1332b13fa4", "1726ebf7-0845-5afb-a9d9-96283877f72f", "e8deadd8-d4df-5aa5-b63b-b4039f41968d", "0d0d6f1d-b2e4-59ce-bd49-068d976f7928", "6c25e3c3-3631-54b5-8bc9-1ae748d432c0", "6ba461d3-3e02-5337-a10e-6fb1e8e2d7ac", "8603db44-c802-585e-af04-007e0b1676de", "8aea1622-0b5f-5768-9df7-6333d790b1f6"]
+  }, {
+    "id": "3d15f6a5-6698-5ee9-8fe0-b4dc4f6629df",
+    "name": "Inventario y punto de venta",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["8a8512fb-9936-5227-bc6e-110f2ef0a8aa", "ba313d53-1510-545c-bb8b-ec5f352f6c37", "4a63295f-f3b4-5404-b7f0-843c9b6a7517", "dbc01087-b14d-5ac0-b119-13829f9ef886", "593f83f6-e9bb-5519-b2ef-247449056fe6", "ea0e746b-fbb9-5e8c-8802-8f54e9c9105b", "a10801b1-5501-51ca-b11f-190ca3a56f19", "6cdeb171-ffca-583c-8f04-4a012a9384a6", "e1bb8e0b-faaf-5c18-9a56-95fb3a443473", "6275042f-6c3c-5776-9d82-91fd1a4fa5a7"]
+  }],
+  "urls": ["http://127.0.0.1:4323/"],
+  "plugins": []
+}
